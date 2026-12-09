@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Open nursing learning library from Master Yomal Academy.">
+  <meta name="theme-color" content="#102a43">
+  <title>Learning Library | Master Yomal Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+  <style>
+    .library-hero{padding:75px max(8vw,28px);background:linear-gradient(120deg,#f2f8f6,#e6f2ed)}
+    .library-hero h1{font-size:clamp(38px,5vw,58px);margin:0 0 16px}
+    .library-hero p:last-child{max-width:650px;color:#617486;line-height:1.8;font-size:14px}
+    .library-wrap{padding:65px max(8vw,28px) 90px}
+    .library-intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}
+    .library-intro h2{font-size:30px;margin:0}
+    .library-intro p{font-size:12px;color:#617486;max-width:390px;line-height:1.7;margin:0}
+    .library-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .library-card{border:1px solid #e3ebe8;border-radius:12px;padding:25px;background:#fff;scroll-margin-top:100px}
+    .library-card .course-icon{margin-bottom:18px}
+    .library-card h3{font-size:20px;margin:10px 0}
+    .library-card p{font-size:12px;line-height:1.8;color:#617486}
+    .resource-list{margin:20px 0 0;padding:0;list-style:none;border-top:1px solid #e3ebe8}
+    .resource-list li{padding:12px 0;border-bottom:1px solid #edf1ef;font-size:11px;color:#526777;display:flex;justify-content:space-between;gap:10px}
+    .status{font-size:9px;font-weight:800;letter-spacing:.7px;color:#9a772f;background:#fbf2df;padding:5px 7px;border-radius:5px;white-space:nowrap}
+    .library-notice{margin-top:28px;padding:18px 20px;border-left:3px solid #1c8a82;background:#f4faf7;color:#617486;font-size:11px;line-height:1.8}
+    @media(max-width:800px){.library-grid{grid-template-columns:1fr 1fr}.library-intro{display:block}.library-intro p{margin-top:14px}}
+    @media(max-width:560px){.library-grid{grid-template-columns:1fr}.library-hero{padding:60px 24px}.library-wrap{padding:55px 24px 70px}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Master Yomal Academy home"><span class="brand-mark">MY</span><span class="brand-name">MASTER YOMAL <strong>ACADEMY</strong></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="#library">Library</a><a href="index.html#about">About</a><a href="index.html#contact" class="nav-cta">Contact</a></nav>
+  </header>
+  <main>
+    <section class="library-hero">
+      <p class="eyebrow"><span></span> OPEN LEARNING · NO ACCOUNT REQUIRED</p>
+      <h1>Your nursing learning<br><em>library.</em></h1>
+      <p>Explore core nursing subjects in one place. Lecture videos, study notes and practice MCQs will be added topic by topic. You can browse this public library without creating an account.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#library">Browse subjects <span>↓</span></a><a class="button button-quiet" href="index.html">Back to academy</a></div>
+    </section>
+    <section class="library-wrap" id="library">
+      <div class="library-intro"><div><p class="eyebrow">NURSING ACADEMY</p><h2>Choose a subject area</h2></div><p>Each subject will contain structured lessons, downloadable learning resources and self-assessment questions as content is prepared and reviewed.</p></div>
+      <div class="library-grid">
+        <article class="library-card" id="anatomy"><div class="course-icon icon-blue">⌁</div><span class="course-kicker">FOUNDATION SUBJECT</span><h3>Anatomy &amp; Physiology</h3><p>Study the structure and functions of the human body, organ systems and their relationships.</p><ul class="resource-list"><li><span>Lecture videos</span><span class="status">COMING SOON</span></li><li><span>Study notes (PDF)</span><span class="status">COMING SOON</span></li><li><span>Practice MCQs</span><span class="status">COMING SOON</span></li></ul></article>
+        <article class="library-card" id="medical-surgical"><div class="course-icon icon-green">✚</div><span class="course-kicker">CLINICAL SUBJECT</span><h3>Medical &amp; Surgical Nursing</h3><p>Build knowledge of common conditions, patient assessment, nursing interventions and care planning.</p><ul class="resource-list"><li><span>Lecture videos</span><span class="status">COMING SOON</span></li><li><span>Study notes (PDF)</span><span class="status">COMING SOON</span></li><li><span>Practice MCQs</span><span class="status">COMING SOON</span></li></ul></article>
+        <article class="library-card" id="emergency-critical"><div class="course-icon icon-gold">⌁</div><span class="course-kicker">ACUTE CARE SUBJECT</span><h3>Emergency &amp; Critical Care</h3><p>Explore emergency assessment, resuscitation concepts and foundational critical care knowledge.</p><ul class="resource-list"><li><span>Lecture videos</span><span class="status">COMING SOON</span></li><li><span>Study notes (PDF)</span><span class="status">COMING SOON</span></li><li><span>Practice MCQs</span><span class="status">COMING SOON</span></li></ul></article>
+      </div>
+      <div class="library-notice"><strong>Learning resource notice:</strong> This library is under development. Materials will be published after review. Educational content is intended to support learning and does not replace institutional protocols, clinical supervision or professional judgement in patient care.</div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">MY</span><span class="brand-name">MASTER YOMAL <strong>ACADEMY</strong></span></a><span>Learn · Develop · Achieve</span><span>© <span id="year"></span> Master Yomal Academy</span></footer>
+</body>
+</html>
